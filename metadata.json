@@ -1,0 +1,6 @@
+{
+  "name": "Coutloot UX Case Study",
+  "description": "Evidence-backed UX case study detailing how AI-assisted listing and a vertical video feed reduced seller listing time and increased buyer session length.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
